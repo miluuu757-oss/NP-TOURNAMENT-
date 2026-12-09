@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NP TOURNAMENT — Official Esports Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ["'Chakra Petch'", "sans-serif"],
+            sans: ["'Inter'", "sans-serif"],
+          },
+          colors: {
+            void: "#06080E",
+            panel: "#0D111C",
+            panelElev: "#131928",
+            ember: "#FF5A1F",
+            emberSoft: "#FF8452",
+            cyanPulse: "#22D3EE",
+          },
+          boxShadow: {
+            emberGlow: "0 14px 36px -10px rgba(255, 90, 31, 0.45)",
+            arenaCard: "0 24px 60px -18px rgba(0, 0, 0, 0.85)",
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #06080e;
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(255, 90, 31, 0.16), transparent 48%),
+        radial-gradient(circle at 85% 22%, rgba(34, 211, 238, 0.07), transparent 38%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans text-slate-100 antialiased selection:bg-ember selection:text-white">
+  <!-- Top Bar -->
+  <header class="border-b border-white/10 bg-void/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-4xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-ember to-orange-600 font-display text-sm font-bold text-white">
+          NP
+        </span>
+        <span class="font-display text-base font-bold tracking-wide text-white">
+          NP <span class="text-emberSoft">TOURNAMENT</span>
+        </span>
+      </a>
+
+      <div class="flex items-center gap-3">
+        <a href="#install-guide" class="text-xs font-semibold text-slate-300 transition hover:text-white">
+          Install Guide
+        </a>
+        <span class="rounded-full border border-emerald-400/30 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-300">
+          v1.0 Live
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="mx-auto flex w-full max-w-4xl flex-1 flex-col justify-center px-4 py-10 sm:px-6 sm:py-14">
+    <div class="grid items-center gap-6 md:grid-cols-12">
+      <!-- Hero Card -->
+      <section class="rounded-3xl border border-white/10 bg-panel/95 p-6 shadow-arenaCard sm:p-8 md:col-span-7">
+        <div class="inline-flex items-center gap-2 rounded-full border border-ember/30 bg-ember/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-widest text-emberSoft">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+          <span>Android APK • v1.0</span>
+        </div>
+
+        <h1 class="mt-4 font-display text-3xl font-bold uppercase tracking-wide text-white sm:text-4xl">
+          NP <span class="text-emberSoft">TOURNAMENT</span>
+        </h1>
+
+        <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+          Official tournament application and community hub for NP TOURNAMENT players.
+        </p>
+
+        <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+          <a
+            href="https://github.com/miluuu757-oss/NP-TOURNAMENT-v1.0/releases/download/V1.0/NP.TOURNAMENT.apk"
+            download="NP.TOURNAMENT.apk"
+            class="flex flex-1 items-center justify-center gap-2.5 rounded-2xl bg-gradient-to-r from-ember to-orange-600 px-5 py-3.5 text-sm font-bold text-white shadow-emberGlow transition hover:brightness-110 active:scale-[0.99]"
+          >
+            <svg class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+            </svg>
+            <span>Download APK</span>
+          </a>
+
+          <a
+            href="https://chat.whatsapp.com/IY71WUOK73pGPsVrB99Vlg?s=cl&p=a&iam=2"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex flex-1 items-center justify-center gap-2.5 rounded-2xl border border-emerald-400/30 bg-emerald-500/10 px-5 py-3.5 text-sm font-bold text-emerald-300 transition hover:border-emerald-400/50 hover:bg-emerald-500/15 active:scale-[0.99]"
+          >
+            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+            <span>Join WhatsApp</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Install Guide Card -->
+      <section id="install-guide" aria-labelledby="guide-heading" class="rounded-3xl border border-white/10 bg-panelElev/90 p-6 shadow-arenaCard md:col-span-5">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3.5">
+          <h2 id="guide-heading" class="font-display text-xs font-bold uppercase tracking-widest text-emberSoft">
+            Install Guide
+          </h2>
+          <span class="text-[11px] font-semibold text-cyanPulse">Android</span>
+        </div>
+
+        <ol class="mt-4 space-y-3.5 text-xs leading-relaxed text-slate-300">
+          <li class="flex items-start gap-3">
+            <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-ember/20 text-[11px] font-bold text-emberSoft">1</span>
+            <span>Tap <strong class="font-semibold text-white">Download APK</strong></span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-cyanPulse/15 text-[11px] font-bold text-cyanPulse">2</span>
+            <span>Allow <strong class="font-semibold text-white">Install unknown apps</strong> &amp; install</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-md bg-emerald-500/20 text-[11px] font-bold text-emerald-300">3</span>
+            <span>Open app &amp; <strong class="font-semibold text-white">Join WhatsApp</strong></span>
+          </li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-void/80">
+    <div class="mx-auto flex max-w-4xl items-center justify-between px-4 py-4 text-xs text-slate-400 sm:px-6">
+      <span class="font-display font-bold text-slate-300">NP TOURNAMENT</span>
+      <span>v1.0 Official Release</span>
+    </div>
+  </footer>
+</body>
+</html>
